@@ -1,0 +1,711 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhijit Arvind More — Generative AI Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cd19de612eb75b9e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#08090B',
+        'on-background': '#F5F5F5',
+        'surface': '#111317',
+        'on-surface': '#F5F5F5',
+        'surface-elevated': '#171A20',
+        'on-surface-elevated': '#F5F5F5',
+        'secondary-text': '#858995',
+        'electric-cyan': '#7DF9FF',
+        'on-electric-cyan': '#08090B',
+        'soft-violet': '#9B87FF',
+        'on-soft-violet': '#08090B',
+        'border-subtle': '#252830',
+        'border-strong': '#363B47',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'section-tablet': '56px',
+        'section-mobile': '48px',
+        'page-margin': '32px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -24; }
+    }
+    .animate-flow {
+      stroke-dasharray: 6 6;
+      animation: flowDash 1.4s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-flow { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Minimal Laboratory Index Header -->
+    <header class="w-full border-b border-border-subtle bg-background">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <a href="#hero" class="flex items-center gap-gutter-sm">
+          <span class="font-label text-label-md text-electric-cyan">AAM // LAB</span>
+        </a>
+
+        <nav aria-label="Laboratory sections" class="flex items-center gap-gutter-xl">
+          <a href="#about" data-design-text-token="label-md" class="font-label text-label-md text-secondary-text hover:text-on-background transition-colors">ABOUT</a>
+          <a href="#experiments" data-design-text-token="label-md" class="font-label text-label-md text-secondary-text hover:text-on-background transition-colors">EXPERIMENTS</a>
+          <a href="#architecture" data-design-text-token="label-md" class="font-label text-label-md text-secondary-text hover:text-on-background transition-colors">ARCHITECTURE</a>
+          <a href="#journey" data-design-text-token="label-md" class="font-label text-label-md text-secondary-text hover:text-on-background transition-colors">JOURNEY</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-surface border border-border-subtle">
+          <span class="w-2 h-2 rounded-full bg-electric-cyan inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">LIVE · AVAILABLE</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-[1200px] mx-auto px-page-margin py-section flex flex-col gap-section">
+
+      <!-- 9. Contact Section (Top Collaborate Banner) -->
+      <section id="contact" aria-labelledby="contact-heading" class="bg-surface border border-border-subtle rounded-md p-gutter-xl flex items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">06 // COLLABORATE</span>
+          <h2 id="contact-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background">Have an intelligent idea?</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">
+            Reach out at <span class="text-on-surface font-label">contact@abhijitmore.dev</span> or connect below.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+          <button id="desktop-resume-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="magnetic-btn inline-flex items-center gap-gutter-sm px-5 py-3 rounded bg-electric-cyan text-on-electric-cyan font-title text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download Resume</span>
+          </button>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-5 py-3 rounded bg-background border border-border-subtle font-label text-label-md text-on-surface hover:border-border-strong">
+            <span>GITHUB</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-5 py-3 rounded bg-background border border-border-subtle font-label text-label-md text-on-surface hover:border-border-strong">
+            <span>LINKEDIN</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. Immersive Hero Section -->
+      <section id="hero" aria-labelledby="hero-headline" class="grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">
+              GENERATIVE AI ENGINEER / INDIA
+            </span>
+            <h1 id="hero-headline" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl text-on-background text-balance">
+              Building intelligence beyond imagination.
+            </h1>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-border-subtle">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-background tracking-wide">ABHIJIT ARVIND MORE</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-soft-violet">
+              Generative AI Engineer | AI Agents | LLM Systems | RAG Architectures
+            </span>
+          </div>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-secondary-text text-pretty max-w-prose">
+            I engineer intelligent systems that transform complex ideas into practical AI-powered experiences.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#experiments" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-btn inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-electric-cyan text-on-electric-cyan font-title text-label-lg transition-transform duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Explore My Work</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+            </a>
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="magnetic-btn inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-surface text-on-surface border border-border-subtle font-title text-label-lg transition-colors duration-state-change ease-state-change hover:border-border-strong">
+              <span data-design-text-token="label-lg">Let&#39;s Connect</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Animated Neural-Network Visualization + Floating System-Status Panel -->
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <div class="relative bg-surface border border-border-subtle rounded-md p-gutter-md overflow-hidden">
+            <canvas id="neural-canvas" width="440" height="340" class="w-full h-[320px] block rounded-sm" aria-label="Interactive AI neural network visualization"></canvas>
+
+            <!-- Floating System-Status Panel -->
+            <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mt-gutter-md bg-background border border-border-subtle rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">SYS.STATUS // ACTIVE</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">NODE: IN-WEST</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-border-subtle">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text">Focus</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Autonomous Agents &amp; RAG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. About Section: Asymmetric Editorial -->
+      <section id="about" aria-labelledby="about-heading" class="grid grid-cols-12 gap-gutter-xl pt-gutter-xl border-t border-border-subtle items-start">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-soft-violet">01 // PHILOSOPHY</span>
+          <h2 id="about-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background text-balance">Beyond the Algorithm.</h2>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">
+            PRACTICAL INTELLIGENCE · ORCHESTRATION · HUMAN UTILITY
+          </p>
+        </div>
+
+        <div class="col-span-7 flex flex-col gap-gutter-lg bg-surface border border-border-subtle rounded-md p-gutter-xl">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+            Large language models are only the substrate. What turns raw capability into dependable software is disciplined orchestration: structured tool calling, grounded retrieval, and deliberate memory boundaries.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text text-pretty">
+            My focus sits at the intersection of Generative AI engineering and product systems—designing autonomous agents, intelligent automation workflows, and practical AI applications that solve real operational problems without unnecessary complexity.
+          </p>
+        </div>
+      </section>
+
+      <!-- 5. Featured Projects: Experiments into Intelligence -->
+      <section id="experiments" aria-labelledby="projects-heading" class="flex flex-col gap-gutter-xl pt-gutter-xl border-t border-border-subtle">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">02 // SELECTED LABS</span>
+            <h2 id="projects-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background text-balance">Experiments into Intelligence.</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">SYSTEM ARCHITECTURE &amp; PROTOTYPES</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-xl">
+          <!-- Project 1: Voice Agent for Local Business -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border-subtle rounded-md overflow-hidden grid grid-cols-12 transition-colors duration-surface-enter ease-surface-enter hover:border-border-strong">
+            <div class="col-span-6 bg-background border-r border-border-subtle p-gutter-md flex items-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYf5GX9lxHL9WF0lJoZej96O4oE2ZT6ebWKKz6yGQx-3SugepVHlXMvmVS2kIYH5AcTdN9s9EPzQCZolProQ0PjbZGCzzF1rnoYBsi_QxH054Nn21hYJWRp_eO7gmDrV7GF8pUyVBbaq92fAJBDKXOAtowlLtdRqZnDS15Wv7f8qbTrXZABvzO8ZoTcgtdpaoxMSvnr0Akek_bM2e-JlRcUoqBctc8Dl2a4XI-fqBRmY07bNvjKsvmBvh3YHw" alt="Acoustic waveform and conversational routing visualization for Voice Agent for Local Business" class="w-full aspect-video object-cover rounded-sm" data-stitch-original-src="1d8596ba041684ad===../../images/project_voice_agent.jpg">
+            </div>
+            <div class="col-span-6 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-violet">EXPERIMENT 01 · VOICE &amp; TOOL CALLING</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Voice Agent for Local Business</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text text-pretty">
+                  A conversational voice assistant engineered to handle inbound customer inquiries, service questions, and appointment scheduling through structured intent routing.
+                </p>
+                <div class="flex flex-col gap-gutter-xs bg-background border border-border-subtle rounded-sm p-gutter-md">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">ARCHITECTURE HIGHLIGHTS</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text">
+                    Streaming speech-to-text → LLM function calling → calendar/business tool execution → low-latency spoken response synthesis.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">Python</span>
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">OpenAI</span>
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">FastAPI</span>
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">Agentic Workflows</span>
+                </div>
+              </div>
+              <footer class="pt-gutter-md border-t border-border-subtle flex items-center justify-between">
+                <button type="button" data-project="voice" class="view-project-btn inline-flex items-center gap-gutter-xs font-label text-label-md text-electric-cyan hover:underline">
+                  <span data-design-text-token="label-md">VIEW PROJECT</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 2: AI Code Review Agent -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border-subtle rounded-md overflow-hidden grid grid-cols-12 transition-colors duration-surface-enter ease-surface-enter hover:border-border-strong">
+            <div class="col-span-6 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-violet">EXPERIMENT 02 · DEVELOPER AUTOMATION</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">AI Code Review Agent</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text text-pretty">
+                  An autonomous code analysis agent that inspects pull-request diffs, retrieves repository context via embeddings, and surfaces actionable architectural feedback.
+                </p>
+                <div class="flex flex-col gap-gutter-xs bg-background border border-border-subtle rounded-sm p-gutter-md">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">ARCHITECTURE HIGHLIGHTS</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text">
+                    Diff parser → vector context retrieval → LangGraph multi-step critique → structured inline review comments.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">LangGraph</span>
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">RAG</span>
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">Vector Databases</span>
+                  <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface">TypeScript</span>
+                </div>
+              </div>
+              <footer class="pt-gutter-md border-t border-border-subtle flex items-center justify-between">
+                <button type="button" data-project="codereview" class="view-project-btn inline-flex items-center gap-gutter-xs font-label text-label-md text-electric-cyan hover:underline">
+                  <span data-design-text-token="label-md">VIEW PROJECT</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+                </button>
+              </footer>
+            </div>
+            <div class="col-span-6 bg-background border-l border-border-subtle p-gutter-md flex items-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBY7tD5LPh-RmNjtTB5bofhUxWf2L404TPbc3Av2iZoOep5fPQ7yk3b9ze26xrEWYcm9QTeNmRIYjPR1wTvdHSkeoekCj2Vt1uQLypo5iAUWAQZlQRoOJeD8qIQ37k3yMtZuu_RNOLhugp3Gm4upjmSM_SPuten0WhXSkae7JMefv1rKP0_vnY7ESHUeKZqCKW2wv7D43QA1MoC5f6KM-hO17090YT_HfvAk7JnO_WRWuly8bosyQT3QRRVsoCK" alt="Abstract syntax tree diff analysis visualization for AI Code Review Agent" class="w-full aspect-video object-cover rounded-sm" data-stitch-original-src="2e3b30a6f7b2c46f===../../images/project_code_review.jpg">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. Technical Expertise: Interactive Constellation Grid -->
+      <section id="expertise" aria-labelledby="expertise-heading" class="flex flex-col gap-gutter-xl pt-gutter-xl border-t border-border-subtle">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-soft-violet">03 // CAPABILITIES</span>
+            <h2 id="expertise-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background">Technical Expertise</h2>
+          </div>
+          <span id="skill-inspector" data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">Select a node to inspect role</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- AI & LLM -->
+          <div class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">AI &amp; LLM</span>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-note="Composable chains and structured LLM pipelines." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">LangChain</button>
+              <button type="button" data-note="Stateful, cyclic multi-agent orchestration graphs." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">LangGraph</button>
+              <button type="button" data-note="Tool calling, structured outputs, and reasoning APIs." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">OpenAI</button>
+              <button type="button" data-note="Foundation model integration and context management." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">LLMs</button>
+              <button type="button" data-note="Grounded retrieval pipelines over domain corpora." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">RAG</button>
+              <button type="button" data-note="Deterministic system prompts and evaluation rubrics." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">Prompt Engineering</button>
+            </div>
+          </div>
+
+          <!-- Development -->
+          <div class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-soft-violet">DEVELOPMENT</span>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-note="Core language for AI orchestration, tooling, and services." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-soft-violet">Python</button>
+              <button type="button" data-note="Async streaming APIs and agent backend services." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-soft-violet">FastAPI</button>
+              <button type="button" data-note="Type-safe frontend interfaces and SDK integrations." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-soft-violet">TypeScript</button>
+              <button type="button" data-note="Interactive AI UIs and streaming state components." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-soft-violet">React</button>
+              <button type="button" data-note="Full-stack web applications and edge-ready routes." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-soft-violet">Next.js</button>
+            </div>
+          </div>
+
+          <!-- AI Infrastructure -->
+          <div class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">AI INFRASTRUCTURE</span>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-note="Semantic indexing and hybrid similarity search." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">Vector Databases</button>
+              <button type="button" data-note="Dense and sparse vector representations for retrieval." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">Embeddings</button>
+              <button type="button" data-note="Reliable REST and WebSocket model integrations." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">APIs</button>
+              <button type="button" data-note="Multi-step planning, tool execution, and state loops." class="skill-node px-3 py-1.5 rounded-full bg-surface-elevated border border-border-subtle font-label text-label-sm text-on-surface hover:border-electric-cyan">Agentic Workflows</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. AI Architecture Visualization: Inside My AI Thinking -->
+      <section id="architecture" aria-labelledby="arch-heading" class="flex flex-col gap-gutter-xl pt-gutter-xl border-t border-border-subtle">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">04 // SYSTEM PIPELINE</span>
+            <h2 id="arch-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background">Inside My AI Thinking.</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">Click any node to inspect stage</span>
+        </div>
+
+        <div class="bg-surface border border-border-subtle rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <!-- Interactive Pipeline Nodes -->
+          <div class="grid grid-cols-6 gap-gutter-md items-center">
+            <button type="button" data-stage="User Input: Normalizes text or voice streams, validates intent boundaries, and attaches session context." class="arch-node bg-background border border-electric-cyan rounded-sm p-gutter-md text-left flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-electric-cyan">01</span>
+              <span class="font-title text-title-md text-on-surface">User Input</span>
+            </button>
+            <button type="button" data-stage="LLM: Interprets intent, reasons over constraints, and emits structured tool-call decisions." class="arch-node bg-background border border-border-subtle rounded-sm p-gutter-md text-left flex flex-col gap-gutter-xs hover:border-soft-violet">
+              <span class="font-label text-label-sm text-soft-violet">02</span>
+              <span class="font-title text-title-md text-on-surface">LLM</span>
+            </button>
+            <button type="button" data-stage="Agent Orchestration: Coordinates multi-step state transitions, retries, and conditional routing." class="arch-node bg-background border border-border-subtle rounded-sm p-gutter-md text-left flex flex-col gap-gutter-xs hover:border-electric-cyan">
+              <span class="font-label text-label-sm text-electric-cyan">03</span>
+              <span class="font-title text-title-md text-on-surface">Orchestration</span>
+            </button>
+            <button type="button" data-stage="Tools: Executes external APIs, code diff parsers, or calendar/database actions safely." class="arch-node bg-background border border-border-subtle rounded-sm p-gutter-md text-left flex flex-col gap-gutter-xs hover:border-soft-violet">
+              <span class="font-label text-label-sm text-soft-violet">04</span>
+              <span class="font-title text-title-md text-on-surface">Tools</span>
+            </button>
+            <button type="button" data-stage="Memory: Retrieves vector embeddings and conversational state to ground reasoning." class="arch-node bg-background border border-border-subtle rounded-sm p-gutter-md text-left flex flex-col gap-gutter-xs hover:border-electric-cyan">
+              <span class="font-label text-label-sm text-electric-cyan">05</span>
+              <span class="font-title text-title-md text-on-surface">Memory</span>
+            </button>
+            <button type="button" data-stage="Response: Streams verified, formatted output back to the user interface." class="arch-node bg-background border border-border-subtle rounded-sm p-gutter-md text-left flex flex-col gap-gutter-xs hover:border-soft-violet">
+              <span class="font-label text-label-sm text-soft-violet">06</span>
+              <span class="font-title text-title-md text-on-surface">Response</span>
+            </button>
+          </div>
+
+          <!-- Animated Signal Line -->
+          <svg class="w-full h-4" viewBox="0 0 1000 16" fill="none" aria-hidden="true">
+            <line x1="20" y1="8" x2="980" y2="8" stroke="#252830" stroke-width="2"></line>
+            <line x1="20" y1="8" x2="980" y2="8" stroke="#7DF9FF" stroke-width="2" class="animate-flow"></line>
+          </svg>
+
+          <!-- Stage Detail Readout -->
+          <div class="bg-background border border-border-subtle rounded-sm p-gutter-md flex items-center justify-between gap-gutter-md">
+            <span id="arch-readout" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+              User Input: Normalizes text or voice streams, validates intent boundaries, and attaches session context.
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan shrink-0">PIPELINE ACTIVE</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Experience and Journey: Learning & Experimentation Timeline -->
+      <section id="journey" aria-labelledby="journey-heading" class="grid grid-cols-12 gap-gutter-xl pt-gutter-xl border-t border-border-subtle items-start">
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-soft-violet">05 // PROGRESSION</span>
+          <h2 id="journey-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background text-balance">My Engineering Journey</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text text-pretty">
+            Continuous learning, hands-on experimentation, and building personal AI systems from first principles.
+          </p>
+        </div>
+
+        <div class="col-span-8 flex flex-col gap-gutter-md">
+          <div class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">PHASE 01 · SOFTWARE FOUNDATIONS</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Python, APIs &amp; Full-Stack Systems</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">Built strong fundamentals in Python, FastAPI, TypeScript, and React to ship clean, responsive web applications and backend services.</p>
+          </div>
+          <div class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-violet">PHASE 02 · LLM &amp; RAG EXPERIMENTATION</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Retrieval-Augmented Generation &amp; Embeddings</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">Explored prompt engineering, chunking strategies, embeddings, and vector databases to ground language model outputs in real data.</p>
+          </div>
+          <div class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">PHASE 03 · AUTONOMOUS AGENTS</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">LangGraph Orchestration &amp; Applied AI</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">Focused on multi-step agentic workflows, tool-calling reliability, and personal projects including voice assistants and AI code review agents.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Certificates Section (Directly Viewable on Page) -->
+      <section id="certificates" aria-labelledby="certificates-heading" class="flex flex-col gap-gutter-xl pt-gutter-xl border-t border-border-subtle">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-electric-cyan">07 // CERTIFICATES</span>
+            <h2 id="certificates-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background">Certifications &amp; Credentials.</h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text max-w-md text-right text-pretty">
+            Direct on-page credential previews covering Generative AI, agent orchestration, and backend engineering.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Certificate 1 -->
+          <article class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="bg-background border border-border-subtle rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">CREDENTIAL // 01</span>
+                  <span class="material-symbols-outlined text-[18px] text-electric-cyan" aria-hidden="true">verified</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-border-subtle flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Agentic AI Hands-on</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text">Powered by IBM Skills Network</span>
+                </div>
+                <div class="pt-gutter-xs flex items-center justify-between text-secondary-text">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">RECIPIENT: ABHIJIT A. MORE</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">COGNITIVE CLASS</span>
+                </div>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text text-pretty">
+                Hands-on credential covering agentic AI architectures, autonomous workflows, and tool-enabled LLM systems.
+              </p>
+            </div>
+            <div class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">ID: 8D6325FD</span>
+              <a href="https://cognitiveclass.ai/certificates/8d6325fd-b518-455a-85d7-464aba5d79d7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-electric-cyan hover:underline">
+                <span>VIEW CERTIFICATE</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificate 2 -->
+          <article class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="bg-background border border-border-subtle rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-violet">CREDENTIAL // 02</span>
+                  <span class="material-symbols-outlined text-[18px] text-soft-violet" aria-hidden="true">verified</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-border-subtle flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Introduction to Generative AI</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text">Powered by Google Cloud</span>
+                </div>
+                <div class="pt-gutter-xs flex items-center justify-between text-secondary-text">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">RECIPIENT: ABHIJIT A. MORE</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">GOOGLE CLOUD</span>
+                </div>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text text-pretty">
+                Foundational credential covering generative AI concepts, large language models, and responsible AI practices.
+              </p>
+            </div>
+            <div class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">ID: 10228557</span>
+              <a href="https://dochub.com/guest-a2jkxqlzxq8mklfsbxzjjqo-wo10adokjv/xgNyr6qwbpLpndlKA5EbY2/image-16-06-26-at-4-20-pm-png?gt=4fFtdygRHs3REUmQyLs4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-electric-cyan hover:underline">
+                <span>VIEW CERTIFICATE</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificate 3 -->
+          <article class="bg-surface border border-border-subtle rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="bg-background border border-border-subtle rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-cyan">CREDENTIAL // 03</span>
+                  <span class="material-symbols-outlined text-[18px] text-electric-cyan" aria-hidden="true">verified</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-border-subtle flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Prompt Engineering</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text">Powered by IBM Skills Network</span>
+                </div>
+                <div class="pt-gutter-xs flex items-center justify-between text-secondary-text">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">RECIPIENT: ABHIJIT A. MORE</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">COGNITIVE CLASS</span>
+                </div>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text text-pretty">
+                Practical credential covering structured prompt design, few-shot reasoning, and reliable LLM output control.
+              </p>
+            </div>
+            <div class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">ID: 886A9D49</span>
+              <a href="https://courses.cognitiveclass.ai/certificates/886a9d4942db47e58ce63483e82cb62b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-electric-cyan hover:underline">
+                <span>VIEW CERTIFICATE</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="w-full border-t border-border-subtle bg-background">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-lg flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">ABHIJIT ARVIND MORE · GENERATIVE AI ENGINEER</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">INDIA</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" hidden class="fixed inset-0 z-50 bg-background/80 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="proj-modal-title">
+    <div class="w-full max-w-xl bg-surface border border-border-strong rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between pb-gutter-sm border-b border-border-subtle">
+        <h2 id="proj-modal-title" class="font-headline text-headline-md text-on-background">Project Architecture</h2>
+        <button id="proj-modal-close" type="button" aria-label="Close project details" class="text-secondary-text hover:text-on-background">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <p id="proj-modal-body" class="font-body text-body-md text-secondary-text"></p>
+      <div class="flex justify-end pt-gutter-sm">
+        <button id="proj-modal-done" type="button" class="px-5 py-2 rounded bg-electric-cyan text-on-electric-cyan font-title text-label-lg">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Neural network canvas animation
+      const canvas = document.getElementById('neural-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        const nodes = Array.from({ length: 18 }, (_, i) => ({
+          x: 40 + (i % 6) * 72 + (Math.random() * 20 - 10),
+          y: 50 + Math.floor(i / 6) * 110 + (Math.random() * 24 - 12),
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          cyan: i % 3 === 0
+        }));
+
+        function draw() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          for (let i = 0; i < nodes.length; i++) {
+            const a = nodes[i];
+            a.x += a.vx; a.y += a.vy;
+            if (a.x < 24 || a.x > canvas.width - 24) a.vx *= -1;
+            if (a.y < 24 || a.y > canvas.height - 24) a.vy *= -1;
+            for (let j = i + 1; j < nodes.length; j++) {
+              const b = nodes[j];
+              const d = Math.hypot(a.x - b.x, a.y - b.y);
+              if (d < 130) {
+                ctx.strokeStyle = a.cyan ? 'rgba(125,249,255,0.22)' : 'rgba(155,135,255,0.18)';
+                ctx.lineWidth = 1;
+                ctx.beginPath();
+                ctx.moveTo(a.x, a.y);
+                ctx.lineTo(b.x, b.y);
+                ctx.stroke();
+              }
+            }
+          }
+          nodes.forEach((n) => {
+            ctx.fillStyle = n.cyan ? '#7DF9FF' : '#9B87FF';
+            ctx.beginPath();
+            ctx.arc(n.x, n.y, 3.2, 0, Math.PI * 2);
+            ctx.fill();
+          });
+          requestAnimationFrame(draw);
+        }
+        draw();
+      }
+
+      // Skill constellation inspector
+      const inspector = document.getElementById('skill-inspector');
+      document.querySelectorAll('.skill-node').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          inspector.textContent = btn.textContent + ' — ' + btn.getAttribute('data-note');
+        });
+      });
+
+      // Architecture pipeline inspector
+      const readout = document.getElementById('arch-readout');
+      const archNodes = document.querySelectorAll('.arch-node');
+      archNodes.forEach((node) => {
+        node.addEventListener('click', () => {
+          archNodes.forEach((n) => {
+            n.classList.remove('border-electric-cyan');
+            n.classList.add('border-border-subtle');
+          });
+          node.classList.remove('border-border-subtle');
+          node.classList.add('border-electric-cyan');
+          readout.textContent = node.getAttribute('data-stage');
+        });
+      });
+
+      // Project & Resume modal
+      const modal = document.getElementById('project-modal');
+      const mTitle = document.getElementById('proj-modal-title');
+      const mBody = document.getElementById('proj-modal-body');
+      const details = {
+        voice: {
+          title: 'Voice Agent for Local Business',
+          body: 'Designed with a streaming FastAPI backend, OpenAI tool-calling schemas, and deterministic fallback prompts to handle customer inquiries and booking workflows cleanly.'
+        },
+        codereview: {
+          title: 'AI Code Review Agent',
+          body: 'Uses LangGraph to orchestrate diff parsing, vector-database context lookup, and multi-pass critique so pull requests receive grounded, actionable feedback.'
+        },
+        resume: {
+          title: 'Abhijit Arvind More — Resume',
+          body: 'Generative AI Engineer based in India. Core focus: LangChain, LangGraph, OpenAI, RAG, Python, FastAPI, TypeScript, React, Next.js, Vector Databases, and Agentic Workflows.'
+        },
+        genai: {
+          title: 'Certificate: Generative AI & LLM Systems',
+          body: 'Recipient: Abhijit Arvind More · Credential ID: CERT-AI-01. Covers foundation model prompting, RAG architectures, vector embeddings, and systematic evaluation.'
+        },
+        agents: {
+          title: 'Certificate: LangGraph & Agentic Workflows',
+          body: 'Recipient: Abhijit Arvind More · Credential ID: CERT-AG-02. Focuses on stateful multi-step agent orchestration, tool calling, memory routing, and guardrails.'
+        },
+        python: {
+          title: 'Certificate: Python & FastAPI Engineering',
+          body: 'Recipient: Abhijit Arvind More · Credential ID: CERT-PY-03. Covers asynchronous Python APIs, structured validation, and production AI service integration.'
+        }
+      };
+
+      document.querySelectorAll('.view-project-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = details[btn.getAttribute('data-project')];
+          mTitle.textContent = item.title;
+          mBody.textContent = item.body;
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      document.querySelectorAll('.view-cert-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = details[btn.getAttribute('data-cert')];
+          mTitle.textContent = item.title;
+          mBody.textContent = item.body;
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      document.getElementById('desktop-resume-btn').addEventListener('click', () => {
+        mTitle.textContent = details.resume.title;
+        mBody.textContent = details.resume.body;
+        modal.removeAttribute('hidden');
+      });
+
+      [document.getElementById('proj-modal-close'), document.getElementById('proj-modal-done')].forEach((b) => {
+        b.addEventListener('click', () => modal.setAttribute('hidden', ''));
+      });
+    })();
+  </script>
+
+
+</body></html>

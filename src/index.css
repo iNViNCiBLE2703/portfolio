@@ -1,0 +1,259 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-lab-bg: #05070B;
+  --color-lab-secondary: #0B1018;
+  --color-lab-card: #080D14;
+  --color-lab-text: #F5F7FA;
+  --color-lab-muted: #9BA7B5;
+  --color-lab-cyan: #00E5FF;
+  --color-lab-violet: #9B5CFF;
+  --color-lab-blue: #268BFF;
+  --color-lab-border: #1B2938;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root,
+.dark {
+  --bg: #05070B;
+  --surface: #0B1018;
+  --surface-elevated: #080D14;
+  --ink: #F5F7FA;
+  --ink-muted: #9BA7B5;
+  --rule: #1B2938;
+  --rule-strong: #2A3F55;
+  --accent: #00E5FF;
+  --accent-violet: #9B5CFF;
+  --accent-blue: #268BFF;
+  --accent-ink: #05070B;
+  --accent-soft: rgba(0, 229, 255, 0.1);
+  --ok: #34D399;
+  --del-bg: rgba(248, 113, 113, 0.12);
+  --add-bg: rgba(52, 211, 153, 0.1);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: #05070B;
+    color: #F5F7FA;
+  }
+
+  body {
+    background-color: #05070B;
+    color: #F5F7FA;
+    font-family: "Inter", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Space Grotesk", sans-serif;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Custom active global cursor hides default pointer only on fine pointer desktops when enabled */
+body.custom-cursor-active,
+body.custom-cursor-active a,
+body.custom-cursor-active button,
+body.custom-cursor-active [role="button"],
+body.custom-cursor-active [role="tab"] {
+  cursor: none;
+}
+
+/* Subtle holographic lab grid background */
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(27, 41, 56, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 41, 56, 0.35) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Gradient Glow unified button effect across the portfolio */
+.gradient-glow-btn {
+  position: relative;
+  background:
+    linear-gradient(#080D14, #080D14) padding-box,
+    linear-gradient(120deg, #9B5CFF, #268BFF, #00E5FF) border-box;
+  border: 1px solid transparent;
+  color: #F5F7FA;
+  box-shadow:
+    0 0 18px -6px rgba(155, 92, 255, 0.45),
+    0 0 18px -8px rgba(0, 229, 255, 0.4);
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms ease,
+    color 180ms ease;
+}
+
+.gradient-glow-btn:hover,
+.gradient-glow-btn:focus-visible {
+  transform: scale(1.03);
+  color: #F5F7FA;
+  box-shadow:
+    0 0 28px -4px rgba(155, 92, 255, 0.65),
+    0 0 26px -4px rgba(0, 229, 255, 0.55);
+}
+
+.gradient-glow-btn:active {
+  transform: scale(0.97);
+}
+
+.gradient-glow-btn-active {
+  background:
+    linear-gradient(135deg, rgba(155, 92, 255, 0.24), rgba(0, 229, 255, 0.2)) padding-box,
+    linear-gradient(120deg, #9B5CFF, #268BFF, #00E5FF) border-box;
+  box-shadow:
+    0 0 26px -4px rgba(155, 92, 255, 0.6),
+    0 0 24px -4px rgba(0, 229, 255, 0.55);
+}
+
+/* Liquid organic morphing blob cursor */
+@keyframes liquidMorph {
+  0%,
+  100% {
+    border-radius: 58% 42% 52% 48% / 44% 56% 44% 56%;
+  }
+  33% {
+    border-radius: 42% 58% 40% 60% / 58% 42% 58% 42%;
+  }
+  66% {
+    border-radius: 50% 50% 62% 38% / 38% 62% 38% 62%;
+  }
+}
+
+.liquid-blob {
+  animation: liquidMorph 4.2s ease-in-out infinite;
+}
+
+/* Orbit violet ring spin */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.orbit-spin {
+  animation: spinSlow 4.8s linear infinite;
+}
+
+.orbit-spin-reverse {
+  animation: spinSlow 9s linear infinite reverse;
+}
+
+/* AI Scanline vertical sweep */
+@keyframes aiScanSweep {
+  0% {
+    transform: translateY(-100%);
+  }
+  50% {
+    transform: translateY(420%);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.ai-scan-beam {
+  animation: aiScanSweep 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Target cursor scanning bracket pulse */
+@keyframes reticleScan {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 0.65;
+  }
+}
+
+.reticle-scan {
+  animation: reticleScan 2.1s ease-in-out infinite;
+}
+
+/* Click ripple ring */
+@keyframes clickRipple {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(3.2);
+    opacity: 0;
+  }
+}
+
+.animate-ripple {
+  animation: clickRipple 700ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Drawer & fade transitions */
+@keyframes drawerSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-drawer-in {
+  animation: drawerSlideIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-blob,
+  .orbit-spin,
+  .orbit-spin-reverse,
+  .ai-scan-beam,
+  .reticle-scan,
+  .animate-ripple,
+  .animate-drawer-in {
+    animation: none;
+  }
+  .gradient-glow-btn {
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-resume,
+  #printable-resume * {
+    visibility: visible;
+  }
+  #printable-resume {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    background: #FFFFFF !important;
+    color: #05070B !important;
+    border: none !important;
+    padding: 24px !important;
+  }
+}
