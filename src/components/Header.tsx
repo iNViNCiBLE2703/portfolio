@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { id: 'experiments', label: 'Experiments' },
   { id: 'architecture', label: 'Architecture' },
   { id: 'journey', label: 'Journey' },
+  { id: 'drive', label: 'Drive' },
   { id: 'ui-lab', label: 'UI Lab' },
 ];
 

@@ -13,6 +13,7 @@ import {
   CursorShowcase,
   GlobalCustomCursor,
 } from './components/CursorShowcase';
+import { GoogleDriveSection } from './components/GoogleDriveSection';
 import { Header } from './components/Header';
 import { HeroShowcase } from './components/HeroShowcase';
 import { InteractiveElementsLab } from './components/InteractiveElementsLab';
@@ -555,6 +556,9 @@ export default function App() {
             })}
           </div>
         </section>
+
+        {/* 08. Google Drive Workspace Vault */}
+        <GoogleDriveSection />
 
         {/* Interactive UI Laboratory: Cursors & Interactive Elements */}
         <div

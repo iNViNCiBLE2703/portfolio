@@ -119,6 +119,84 @@ body.custom-cursor-active [role="tab"] {
     0 0 24px -4px rgba(0, 229, 255, 0.55);
 }
 
+/* Official Google Sign-In Material Button (dark surface variant) */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: #131314;
+  background-image: none;
+  border: 1px solid #8E918F;
+  border-radius: 10px;
+  box-sizing: border-box;
+  color: #E3E3E3;
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  height: 42px;
+  letter-spacing: 0.2px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 16px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  vertical-align: middle;
+  white-space: nowrap;
+  width: auto;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 20px;
+  margin-right: 12px;
+  min-width: 20px;
+  width: 20px;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.gsi-material-button .gsi-material-button-contents {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gsi-material-button .gsi-material-button-state {
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transition: opacity 0.2s ease;
+}
+
+.gsi-material-button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.gsi-material-button:not(:disabled):hover {
+  border-color: #00E5FF;
+  box-shadow: 0 0 18px -6px rgba(0, 229, 255, 0.55);
+}
+
+.gsi-material-button:not(:disabled):hover .gsi-material-button-state {
+  background-color: #E3E3E3;
+  opacity: 0.08;
+}
+
 /* Liquid organic morphing blob cursor */
 @keyframes liquidMorph {
   0%,
